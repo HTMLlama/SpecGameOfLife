@@ -58,3 +58,7 @@ src/
   view/                      LifeFrame, BoardCanvas, HelpDialog
 tests/TestTheoLife.spec      rules, patterns, controls, and headless rendering
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Andrew Hughes. The `spec-lang/` submodule is a separate project under its own license (Apache 2.0 at the pinned commit).
