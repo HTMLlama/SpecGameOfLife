@@ -1,0 +1,19 @@
+{
+  "name": "theolife",
+  "version": "0.1.0",
+  "description": "Conway's Game of Life in the terminal, written in Spec with the Theo TUI toolkit",
+  "source": "src/TheoLife.spec",
+  "sourceDirs": [
+    "src",
+    "spec-lang/stdlib/src",
+    "spec-lang/compiler/src"
+  ],
+  "output": "bin/theolife",
+  "physicalPixelDimensions": false,
+  "tests": {
+    "dirs": [
+      "tests"
+    ],
+    "runner": "specunit"
+  }
+}

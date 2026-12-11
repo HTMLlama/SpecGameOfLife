@@ -1,0 +1,4 @@
+[submodule "spec-lang"]
+	path = spec-lang
+	url = https://github.com/OmniImpact/spec-lang.git
+	shallow = true
